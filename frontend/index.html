@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Customer Support Agent</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-mesh" aria-hidden="true">
+      <div class="bg-orb bg-orb--a"></div>
+      <div class="bg-orb bg-orb--b"></div>
+      <div class="bg-orb bg-orb--c"></div>
+      <div class="bg-bubble bg-bubble--1"></div>
+      <div class="bg-bubble bg-bubble--2"></div>
+      <div class="bg-bubble bg-bubble--3"></div>
+      <div class="bg-bubble bg-bubble--4"></div>
+      <div class="bg-bubble bg-bubble--5"></div>
+      <div class="bg-bubble bg-bubble--6"></div>
+      <div class="bg-bubble bg-bubble--7"></div>
+      <div class="bg-bubble bg-bubble--8"></div>
+      <div class="bg-bubble bg-bubble--9"></div>
+      <div class="bg-bubble bg-bubble--10"></div>
+      <div class="bg-bubble bg-bubble--11"></div>
+      <div class="bg-bubble bg-bubble--12"></div>
+      <div class="bg-bubble bg-bubble--13"></div>
+      <div class="bg-bubble bg-bubble--14"></div>
+      <div class="bg-bubble bg-bubble--15"></div>
+      <div class="bg-bubble bg-bubble--16"></div>
+      <div class="bg-bubble bg-bubble--17"></div>
+      <div class="bg-bubble bg-bubble--18"></div>
+    </div>
+    <div class="app" id="app">
+      <header class="header">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="32" height="32" rx="11" fill="url(#g)" />
+              <path
+                d="M9 12h14v1.5H9V12zm0 4h10v1.5H9V16zm0 4h7v1.5H9V20z"
+                fill="white"
+                fill-opacity="0.92"
+              />
+              <defs>
+                <linearGradient id="g" x1="4" y1="4" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#3b82f6" />
+                  <stop offset="0.5" stop-color="#1d4ed8" />
+                  <stop offset="1" stop-color="#172554" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <h1>Support Agent</h1>
+            <p class="subtitle">Orders, returns, refunds &amp; billing — ask anything.</p>
+          </div>
+        </div>
+      </header>
+
+      <main class="chat-shell">
+        <div class="chat-panel">
+          <div class="chat-toolbar">
+            <span class="toolbar-title">Messages</span>
+            <span class="toolbar-hint">Orders 1001–1004 · policies · escalations</span>
+          </div>
+
+          <div id="messages" class="messages chat-feed" aria-live="polite"></div>
+
+          <div class="composer-wrap">
+            <form id="chat-form" class="composer" autocomplete="off">
+              <label class="sr-only" for="user-input">Your message</label>
+              <div class="input-shell">
+                <input
+                  id="user-input"
+                  type="text"
+                  placeholder="Ask about your order, refund, return, delivery, or payment…"
+                  required
+                  maxlength="2000"
+                />
+              </div>
+              <button type="submit" id="send-btn" class="send-btn" aria-label="Send message">
+                <span class="send-label">Send</span>
+                <svg class="send-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M5 12h12m0 0l-4-4m4 4l-4 4"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <aside id="details" class="details hidden">
+          <h2 class="details-heading">Last classification</h2>
+          <p class="details-lead">Intent, confidence, and escalation from the latest reply.</p>
+          <ul class="stat-grid">
+            <li class="stat-card">
+              <span class="stat-label">Intent</span>
+              <span class="stat-value" id="detail-intent">—</span>
+            </li>
+            <li class="stat-card">
+              <span class="stat-label">Confidence</span>
+              <span class="stat-value stat-value--accent" id="detail-confidence">—</span>
+            </li>
+            <li class="stat-card">
+              <span class="stat-label">Escalated</span>
+              <span class="stat-value" id="detail-escalated">—</span>
+            </li>
+            <li class="stat-card stat-card--wide">
+              <span class="stat-label">Ticket ID</span>
+              <span class="stat-value stat-mono" id="detail-ticket">—</span>
+            </li>
+          </ul>
+        </aside>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

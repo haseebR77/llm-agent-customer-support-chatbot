@@ -1,0 +1,37 @@
+[
+  {
+    "category": "refund_policy",
+    "question": "What is your refund policy?",
+    "answer": "We offer full refunds within 30 days of delivery for unused items in original packaging. Refunds are processed to the original payment method within 5–7 business days after we receive and inspect the return."
+  },
+  {
+    "category": "delivery_time",
+    "question": "How long does delivery take?",
+    "answer": "Standard shipping typically takes 3–5 business days after your order dispatches. Express delivery (1–2 business days) is available at checkout where supported. You will receive tracking information by email once the order ships."
+  },
+  {
+    "category": "return_process",
+    "question": "How do I return a product?",
+    "answer": "Start a return from your order history or ask me to begin a return. Pack the item securely, attach the prepaid label we email you, and drop it off at any partner location. Refunds are issued after we receive the item."
+  },
+  {
+    "category": "cancellation",
+    "question": "Can I cancel my order?",
+    "answer": "You can cancel before an order ships for a full refund. After shipping, refuse delivery or use our return process once the package arrives."
+  },
+  {
+    "category": "payment_issues",
+    "question": "My payment failed. What should I do?",
+    "answer": "Verify your card number, expiry, CVV, and billing address. Try a different card or payment method, or contact your bank to authorize the charge. If problems continue, we can connect you with billing support."
+  },
+  {
+    "category": "product_information",
+    "question": "Where can I find product specifications?",
+    "answer": "Each product page lists materials, dimensions, weight, care instructions, and warranty coverage. If something is missing, tell us the product name or SKU and we will confirm details from our catalog."
+  },
+  {
+    "category": "human_support",
+    "question": "How do I reach a human?",
+    "answer": "A member of our team will pick up your ticket and respond by email, usually within one business day."
+  }
+]
